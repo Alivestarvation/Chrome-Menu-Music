@@ -1,9 +1,8 @@
-# Chrome-Menü-Musik
+# Chrome Menu Music
 
 ## Installation
-1. Entpacke den heruntergeladenen Ordner auf deinem PC.
-2. Lege deine gewünschte Audiodatei in diesen Ordner und benenne sie genau in **`musik.mp3`** um.
-3. Öffne in Google Chrome die Seite `chrome://extensions`.
-4. Aktiviere oben rechts den **Entwicklermodus**.
-5. Klicke oben links auf **Entpackte Erweiterung laden** und wähle den entpackten Ordner aus.
-
+1. Extract the downloaded folder on your PC.
+2. Place your desired audio file into this folder and rename it to **`musik.mp3`**.
+3. Open `chrome://extensions` in Google Chrome.
+4. Enable **Developer mode** in the top right corner.
+5. Click **Load unpacked** in the top left corner and select the extracted folder.
