@@ -1,5 +1,4 @@
 # Chrome-Menü-Musik
-Anleitung:
 
 ## Installation
 1. Klicke oben auf den grünen Button **Code** und wähle **Download ZIP**.
