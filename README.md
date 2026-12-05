@@ -1,4 +1,4 @@
-# Chrome-Menu-Music
+# Chrome-Menü-Musik
 Anleitung:
 
 ## Installation
